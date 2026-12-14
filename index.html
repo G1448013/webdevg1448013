@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Krakow - Tour Guide</title>
+
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+        <header>
+            <h1 id="myHeading">Krakow - Tour Guide</h1>
+        </header>
+
+        <div class="main">
+
+            
+            <nav class="mobile-nav">
+
+                <input type="checkbox" id="menu-toggle" />
+
+                <label for="menu-toggle" class="hamburger">
+                    &#9776;
+                </label>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="touristinfo.html">Tourist Information</a></li>
+                    <li><a href="events.html">Events and Culture</a></li>
+                    <li>
+                        <a href="favourites.html">
+                            Favourites
+                            <span id="favourites-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            
+            <div class="content">
+
+                <!-- slideshow pics -->
+                <section class="welcome-section">
+
+                    <h2 class="welcome-title">Discover Krakow</h2>
+
+                    <div class="slideshow">
+
+                        <img
+                            src="images/view1.jpg"
+                            alt="Krakow city view"
+                            class="slide active"
+                        />
+
+                        <img
+                            src="images/view2.jpg"
+                            alt="Krakow architecture"
+                            class="slide"
+                        />
+
+                        <img
+                            src="images/view3.jpg"
+                            alt="Krakow Old Town"
+                            class="slide"
+                        />
+
+                        <img
+                            src="images/view4.jpg"
+                            alt="Krakow streets"
+                            class="slide"
+                        />
+
+                    </div>
+
+                </section>
+
+                
+
+               
+                <section class="attractions">
+
+                    <h2>Places to Discover in Krakow</h2>
+
+                    <p class="attractions-intro">
+                        Discover some of the most beautiful places in Krakow!
+                    </p>
+
+                    <div class="places-grid">
+
+                        
+                        <div class="place-card">
+
+                            <img
+                                src="images/place1.jpg"
+                                alt="Main Market Square"
+                            />
+
+                            <h3>Main Market Square</h3>
+
+                            <p>
+                                The heart of Krakow's Old Town.
+                            </p>
+
+                            <button
+                                class="favourite-btn"
+                                data-id="1"
+                            >☆</button>
+
+                        </div>
+
+                        
+                        <div class="place-card">
+
+                            <img
+                                src="images/place2.jpg"
+                                alt="Wawel Castle"
+                            />
+
+                            <h3>Wawel Castle</h3>
+
+                            <p>
+                                A historic royal castle overlooking the Vistula River.
+                            </p>
+
+                            <button
+                                class="favourite-btn"
+                                data-id="2"
+                            >☆</button>
+
+                        </div>
+
+                        
+                        <div class="place-card">
+
+                            <img
+                                src="images/place3.jpg"
+                                alt="St Mary's Basilica"
+                            />
+
+                            <h3>St Mary's Basilica</h3>
+
+                            <p>
+                                A beautiful Gothic church in the Main Market Square.
+                            </p>
+
+                            <button
+                                class="favourite-btn"
+                                data-id="3"
+                            >☆</button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- button see more -->
+                    <div class="see-more-container">
+
+                        <a
+                            href="favourites.html"
+                            class="see-more-btn"
+                        >
+                            See more →
+                        </a>
+
+                    </div>
+
+                </section>
+
+                
+<div class="tourist-info-banner">
+    <a href="touristinfo.html">
+        <div class="tourist-info-text">
+            <h3>Planning Your Trip to Krakow?</h3>
+            <p>Travelling from abroad? Find useful travel tips, transport information and everything you need to plan your visit.</p>
+        </div>
+        <span class="tourist-info-arrow">→</span>
+    </a>
+</div>
+
+
+
+
+                <!-- bttop -->
+                <div class="backtop-container">
+
+                    <button id="backtop">
+                        Back to top
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        
+        <footer>
+            Kamila Swiatkiewicz G1448013 &copy; 2026
+        </footer>
+
+    </div>
+
+    
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
